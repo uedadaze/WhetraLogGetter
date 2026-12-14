@@ -224,7 +224,7 @@
             padding: 10px 6px;
             font-weight: bold;
             cursor: pointer;
-            font-size: 0.85rem;
+            font-size: 1.2rem;
             transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
             margin-bottom: 0;
             box-shadow: 0 4px 10px rgba(17, 122, 139, 0.3);
@@ -250,7 +250,7 @@
             padding: 10px 6px;
             font-weight: bold;
             cursor: pointer;
-            font-size: 0.85rem;
+            font-size: 1.2rem;
             transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
             margin-bottom: 0;
             box-shadow: 0 4px 10px rgba(220, 53, 69, 0.3);
@@ -375,7 +375,7 @@
             border: none;
             border-radius: 50%;
             color: #aaaaaa;
-            font-size: 12px;
+            font-size: 14px;
             cursor: pointer;
             display: flex;
             align-items: center;
@@ -398,7 +398,7 @@
             padding: 10px;
             font-weight: bold;
             cursor: pointer;
-            font-size: 0.95rem;
+            font-size: 1.2rem;
             transition: background 0.2s, transform 0.1s, box-shadow 0.2s;
             margin-bottom: 15px;
             box-shadow: 0 4px 10px rgba(111, 66, 193, 0.3);
@@ -422,7 +422,7 @@
             padding: 8px 10px;
             margin-top: -5px;
             margin-bottom: 15px;
-            font-size: 0.8rem;
+            font-size: 1.0rem;
             color: #ffe082;
             line-height: 1.4;
             text-align: center;
@@ -431,7 +431,7 @@
 
         .whetra-over-limit-notice strong {
             color: #ffd54f;
-            font-size: 0.85rem;
+            font-size: 0.95rem;
         }
 
         /* 整理画面オーバーレイ */
@@ -475,7 +475,7 @@
             flex: 1;
             min-width: 0;
             overflow-wrap: anywhere;
-            font-size: 1.4rem;
+            font-size: 1.6rem;
             font-weight: 700;
             background: linear-gradient(45deg, #FFD700, #FFA500);
             -webkit-background-clip: text;
@@ -492,7 +492,7 @@
             border-radius: 6px;
             font-weight: bold;
             cursor: pointer;
-            font-size: 0.9rem;
+            font-size: 1.0rem;
             transition: all 0.2s;
             border: none;
         }
@@ -547,7 +547,7 @@
             background: rgba(255, 255, 255, 0.03);
             border-bottom: 1px solid rgba(255, 255, 255, 0.05);
             font-weight: bold;
-            font-size: 1.1rem;
+            font-size: 1.2rem;
             color: #87cefa;
             display: flex;
             justify-content: space-between;
@@ -588,7 +588,7 @@
             border: 1px solid rgba(255, 255, 255, 0.2);
             border-radius: 6px;
             padding: 8px 12px;
-            font-size: 0.9rem;
+            font-size: 1.2rem;
             outline: none;
             cursor: pointer;
             transition: border-color 0.2s;
@@ -607,7 +607,7 @@
             padding: 8px 14px;
             font-weight: bold;
             cursor: pointer;
-            font-size: 0.85rem;
+            font-size: 1.2rem;
             white-space: nowrap;
             transition: background 0.2s, transform 0.1s;
         }
@@ -629,7 +629,7 @@
             padding: 8px 14px;
             font-weight: bold;
             cursor: pointer;
-            font-size: 0.85rem;
+            font-size: 1.2rem;
             white-space: nowrap;
             transition: background 0.2s, transform 0.1s;
         }
@@ -659,7 +659,7 @@
             padding: 9px 15px;
             font-weight: bold;
             cursor: pointer;
-            font-size: 0.85rem;
+            font-size: 1.2rem;
             width: 100%;
             box-sizing: border-box;
             box-shadow: 0 2px 8px rgba(40, 167, 69, 0.3);
@@ -683,7 +683,7 @@
             border: 1px solid rgba(255, 255, 255, 0.2);
             border-radius: 6px;
             padding: 8px 12px;
-            font-size: 0.9rem;
+            font-size: 1.2rem;
             outline: none;
             transition: border-color 0.2s;
         }
@@ -701,7 +701,7 @@
             padding: 8px 12px;
             font-weight: bold;
             cursor: pointer;
-            font-size: 0.85rem;
+            font-size: 1.2rem;
             white-space: nowrap;
             transition: background 0.2s, color 0.2s;
         }
@@ -720,7 +720,7 @@
             padding: 8px 14px;
             font-weight: bold;
             cursor: pointer;
-            font-size: 0.85rem;
+            font-size: 1.2rem;
             white-space: nowrap;
             box-shadow: 0 2px 8px rgba(230, 126, 34, 0.3);
             transition: background 0.2s, transform 0.1s;
@@ -744,7 +744,7 @@
             padding: 8px 14px;
             font-weight: bold;
             cursor: pointer;
-            font-size: 0.85rem;
+            font-size: 1.2rem;
             white-space: nowrap;
             box-shadow: 0 2px 8px rgba(40, 167, 69, 0.3);
             transition: background 0.2s, transform 0.1s;
