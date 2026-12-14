@@ -2767,13 +2767,14 @@
             .replace(/"/g, '&quot;')
             .replace(/'/g, '&#039;');
 
-        // 各ログ項目から不要なボタン等を除外したピュアなHTMLを結合
+        // 出力時に投稿内のリンクを無効化
         let logsHtml = '';
         exportLogs.forEach(log => {
             const tempDiv = document.createElement('div');
             tempDiv.className = 'post';
             tempDiv.id = log.id;
             tempDiv.innerHTML = log.html;
+            disableLinks(tempDiv);
             logsHtml += tempDiv.outerHTML + '\n';
         });
 
